@@ -13,4 +13,3 @@
 
 * 在线工具：[https://www.bittygarden.com](https://www.bittygarden.com)
 * 网址导航：[https://wisteria.bittygarden.com](https://wisteria.bittygarden.com)
-* 石榴小说：[https://pomegranate.bittygarden.com](https://pomegranate.bittygarden.com)
